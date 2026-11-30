@@ -144,6 +144,19 @@ export class MerapiClient {
             .then((res) => res.data)
     }
 
+    requestUserDeletion = async (params: {
+        contact: string
+    }): Promise<void> => {
+        await this.http.post('/wallet/users/delete', params)
+    }
+
+    confirmUserDeletion = async (params: {
+        contact: string
+        code: string
+    }): Promise<void> => {
+        await this.http.post('/wallet/users/delete/confirm', params)
+    }
+
     getBalances = (
         address: string,
         tokens: {

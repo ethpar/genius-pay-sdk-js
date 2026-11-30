@@ -1,6 +1,6 @@
 {
   "name": "genius-pay-sdk",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Official SDK for ethpar services. For more details visit https://www.ethpar.com/#join-network",
   "main": "./lib/index.js",
   "types": "./lib/index.d.ts",
